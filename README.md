@@ -1,0 +1,13 @@
+# DDD Desktop Pals
+
+Teebs and Chumbi roam across your desktop or phone and play random animated scenes together.
+
+Download the Android APK or Windows ZIP from [GitHub Releases](https://github.com/hivekeys/DDD-Desktop-Pals/releases).
+
+## Android
+
+Install the APK on Android 8.0 or later. Open the app to choose Teebs, Chumbi, or both. Select **Start floating pets** and grant **Appear on top** permission to let them roam over other apps.
+
+## Windows
+
+Extract the ZIP on Windows 10 or 11 and run `Launch-DDD-Duo.cmd` from the extracted folder.
