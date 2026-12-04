@@ -22,4 +22,4 @@ Install the APK on Android 8.0 or later. Open the app to choose Teebs, Chumbi, o
 
 ## Windows
 
-Extract the ZIP on Windows 10 or 11 and run `Launch-DDD-Duo.cmd` from the extracted folder.
+Extract the ZIP on Windows 10 or 11 and run `Launch-DDD-Duo.cmd` from the extracted folder. Or run the .exe
